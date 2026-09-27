@@ -1,4 +1,4 @@
-# Problem intorduction
+# Introduction
 There are several educational projects that help first year students study computing platforms at different levels of abstraction at the Faculty of Information Technologies (FIT) in NSU:
 - CdM processors family, which help students learn common ISA implementation practices
 - Cocas assembler and linker, with that students can study how to use assembly language to programm the platform built on top of ISA in order to process data and manage I/O
